@@ -35,7 +35,7 @@ addBtn.addEventListener("click", function() {
     new1.remove();
   });
 
-  new1.appendChild(removeBtn);s
+  new1.appendChild(removeBtn);
   alist.appendChild(new1);
 
   itemInput.value = "";
